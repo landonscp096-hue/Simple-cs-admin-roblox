@@ -1,0 +1,275 @@
+-- use at your own risk, made by Fz1nkidd
+local main = Instance.new("ScreenGui")
+local Image = Instance.new("ImageLabel")
+local TextLabel = Instance.new("TextLabel")
+local Frame = Instance.new("Frame")
+local TextLabel_2 = Instance.new("TextLabel")
+local Frame_2 = Instance.new("Frame")
+local TextButton = Instance.new("TextButton")
+local Frame_3 = Instance.new("Frame")
+local Name = Instance.new("TextLabel")
+local LogsLabel = Instance.new("TextLabel")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local Value1 = Instance.new("TextBox")
+local Value2 = Instance.new("TextBox")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+
+main.Name = "main"
+main.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+main.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Image.Name = "Image"
+Image.Parent = main
+Image.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Image.BackgroundTransparency = 1.000
+Image.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Image.BorderSizePixel = 0
+Image.Position = UDim2.new(0.830807447, 0, 0.744318187, 0)
+Image.Size = UDim2.new(0, 100, 0, 100)
+Image.Image = "rbxassetid://603014408"
+
+TextLabel.Parent = Image
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(-0.5, 0, 0.850000024, 0)
+TextLabel.Size = UDim2.new(0, 200, 0, 50)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = " Simple Admin client sided"
+TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.TextSize = 14.000
+TextLabel.TextStrokeTransparency = 0.450
+
+Frame.Parent = main
+Frame.BackgroundColor3 = Color3.fromRGB(140, 140, 140)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.155218557, 0, 0.206439391, 0)
+Frame.Size = UDim2.new(0, 515, 0, 294)
+
+TextLabel_2.Parent = Frame
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(202, 202, 202)
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Size = UDim2.new(0, 241, 0, 40)
+TextLabel_2.Font = Enum.Font.SourceSansBold
+TextLabel_2.Text = "Simple Cs"
+TextLabel_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.TextSize = 24.000
+
+Frame_2.Parent = Frame
+Frame_2.BackgroundColor3 = Color3.fromRGB(209, 209, 209)
+Frame_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_2.BorderSizePixel = 0
+Frame_2.Position = UDim2.new(0.0174757279, 0, 0.183673471, 0)
+Frame_2.Size = UDim2.new(0, 496, 0, 240)
+
+TextButton.Parent = Frame_2
+TextButton.BackgroundColor3 = Color3.fromRGB(171, 171, 171)
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.Position = UDim2.new(0.0262096766, 0, 0.0375000015, 0)
+TextButton.Size = UDim2.new(0, 162, 0, 33)
+TextButton.Font = Enum.Font.SourceSansBold
+TextButton.Text = "Fly"
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextSize = 14.000
+
+Frame_3.Parent = TextButton
+Frame_3.BackgroundColor3 = Color3.fromRGB(125, 125, 125)
+Frame_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame_3.BorderSizePixel = 0
+Frame_3.Position = UDim2.new(1.81481481, 0, -1.87878788, 0)
+Frame_3.Size = UDim2.new(0, 199, 0, 293)
+
+Name.Name = "Name"
+Name.Parent = Frame_3
+Name.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Name.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Name.BorderSizePixel = 0
+Name.Size = UDim2.new(0, 200, 0, 50)
+Name.Font = Enum.Font.SourceSans
+Name.Text = "Chat Logs"
+Name.TextColor3 = Color3.fromRGB(0, 0, 0)
+Name.TextSize = 24.000
+
+LogsLabel.Name = "LogsLabel"
+LogsLabel.Parent = Frame_3
+LogsLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+LogsLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+LogsLabel.BorderSizePixel = 0
+LogsLabel.Position = UDim2.new(0.111785583, 0, 0.182678223, 0)
+LogsLabel.Size = UDim2.new(0, 153, 0, 230)
+LogsLabel.Font = Enum.Font.SourceSans
+LogsLabel.Text = ""
+LogsLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+LogsLabel.TextSize = 13.000
+LogsLabel.TextWrapped = true
+
+TextButton_2.Parent = Frame_2
+TextButton_2.BackgroundColor3 = Color3.fromRGB(171, 171, 171)
+TextButton_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.BorderSizePixel = 0
+TextButton_2.Position = UDim2.new(0.0262096766, 0, 0.216666669, 0)
+TextButton_2.Size = UDim2.new(0, 162, 0, 33)
+TextButton_2.Font = Enum.Font.SourceSansBold
+TextButton_2.Text = "Rejoin"
+TextButton_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.TextSize = 14.000
+
+TextButton_3.Parent = Frame_2
+TextButton_3.BackgroundColor3 = Color3.fromRGB(171, 171, 171)
+TextButton_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.BorderSizePixel = 0
+TextButton_3.Position = UDim2.new(0.0262096766, 0, 0.387499988, 0)
+TextButton_3.Size = UDim2.new(0, 162, 0, 33)
+TextButton_3.Font = Enum.Font.SourceSansBold
+TextButton_3.Text = "NoClip"
+TextButton_3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.TextSize = 14.000
+
+TextButton_4.Parent = Frame_2
+TextButton_4.BackgroundColor3 = Color3.fromRGB(171, 171, 171)
+TextButton_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_4.BorderSizePixel = 0
+TextButton_4.Position = UDim2.new(0.0262096766, 0, 0.566666663, 0)
+TextButton_4.Size = UDim2.new(0, 162, 0, 33)
+TextButton_4.Font = Enum.Font.SourceSansBold
+TextButton_4.Text = "Set Speed"
+TextButton_4.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_4.TextSize = 14.000
+
+Value1.Name = "Value1"
+Value1.Parent = Frame_2
+Value1.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Value1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Value1.BorderSizePixel = 0
+Value1.Position = UDim2.new(0.381048381, 0, 0.0375000015, 0)
+Value1.Size = UDim2.new(0, 109, 0, 76)
+Value1.Font = Enum.Font.SourceSans
+Value1.PlaceholderText = "-- speed value here --"
+Value1.Text = ""
+Value1.TextColor3 = Color3.fromRGB(0, 0, 0)
+Value1.TextSize = 14.000
+
+Value2.Name = "Value2"
+Value2.Parent = Frame_2
+Value2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Value2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Value2.BorderSizePixel = 0
+Value2.Position = UDim2.new(0.381048381, 0, 0.387499988, 0)
+Value2.Size = UDim2.new(0, 109, 0, 76)
+Value2.Font = Enum.Font.SourceSans
+Value2.PlaceholderText = "-- message here --"
+Value2.Text = ""
+Value2.TextColor3 = Color3.fromRGB(0, 0, 0)
+Value2.TextSize = 14.000
+
+TextButton_5.Parent = Frame_2
+TextButton_5.BackgroundColor3 = Color3.fromRGB(171, 171, 171)
+TextButton_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_5.BorderSizePixel = 0
+TextButton_5.Position = UDim2.new(0.0262096766, 0, 0.741666675, 0)
+TextButton_5.Size = UDim2.new(0, 162, 0, 33)
+TextButton_5.Font = Enum.Font.SourceSansBold
+TextButton_5.Text = "Set message"
+TextButton_5.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_5.TextSize = 14.000
+
+TextButton_6.Parent = Frame_2
+TextButton_6.BackgroundColor3 = Color3.fromRGB(171, 171, 171)
+TextButton_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_6.BorderSizePixel = 0
+TextButton_6.Position = UDim2.new(0.381048381, 0, 0.741666675, 0)
+TextButton_6.Size = UDim2.new(0, 109, 0, 33)
+TextButton_6.Font = Enum.Font.SourceSansBold
+TextButton_6.Text = "Set hint"
+TextButton_6.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_6.TextSize = 14.000
+
+local function TSROUS_fake_script() 
+	local script = Instance.new('LocalScript', Frame_3)
+	local Players = game:GetService("Players")
+	local label = script.Parent:WaitForChild("LogsLabel")
+	local logs = {}
+	local function updateLogs()
+		label.Text = table.concat(logs, "\n")
+	end
+	local function hookPlayer(plr)
+		plr.Chatted:Connect(function(msg)
+			local message = plr.Name .. ": " .. msg
+			table.insert(logs, message)
+			if #logs > 30 then
+				table.remove(logs, 1)
+			end
+			updateLogs()
+		end)
+	end
+	for _, plr in pairs(Players:GetPlayers()) do
+		hookPlayer(plr)
+	end
+	Players.PlayerAdded:Connect(hookPlayer)
+end
+coroutine.wrap(TSROUS_fake_script)()
+
+local function RUSJJP_fake_script() 
+	local script = Instance.new('LocalScript', TextButton)
+	local Players = game:GetService("Players")
+	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	local player = Players.LocalPlayer
+	local character = player.Character or player.CharacterAdded:Wait()
+	local hrp = character:WaitForChild("HumanoidRootPart")
+	local humanoid = character:WaitForChild("Humanoid")
+	local button = script.Parent
+	local flySpeed = 50
+	local smoothness = 0.2
+	local flyActive = false
+	local velocity = Vector3.new(0,0,0)
+	local moveDirection = Vector3.new(0,0,0)
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.W then moveDirection = Vector3.new(0,0,-1) end
+		if input.KeyCode == Enum.KeyCode.S then moveDirection = Vector3.new(0,0,1) end
+		if input.KeyCode == Enum.KeyCode.A then moveDirection = Vector3.new(-1,0,0) end
+		if input.KeyCode == Enum.KeyCode.D then moveDirection = Vector3.new(1,0,0) end
+		if input.KeyCode == Enum.KeyCode.Space then moveDirection = moveDirection + Vector3.new(0,1,0) end
+		if input.KeyCode == Enum.KeyCode.LeftControl then moveDirection = moveDirection + Vector3.new(0,-1,0) end
+	end)
+	UserInputService.InputEnded:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+		if input.KeyCode == Enum.KeyCode.W or input.KeyCode == Enum.KeyCode.S then moveDirection = Vector3.new(0,0,0) end
+		if input.KeyCode == Enum.KeyCode.A or input.KeyCode == Enum.KeyCode.D then moveDirection = Vector3.new(0,0,0) end
+		if input.KeyCode == Enum.KeyCode.Space or input.KeyCode == Enum.KeyCode.LeftControl then moveDirection = Vector3.new(0,0,0) end
+	end)
+	RunService.RenderStepped:Connect(function(deltaTime)
+		if not flyActive then return end
+		local cam = workspace.CurrentCamera
+		local cf = CFrame.new(hrp.Position)
+		local direction = (cam.CFrame:VectorToWorldSpace(moveDirection)).Unit
+		if direction.Magnitude > 0 then
+			velocity = velocity:Lerp(direction * flySpeed, smoothness)
+		else
+			velocity = velocity:Lerp(Vector3.new(0,0,0), smoothness)
+		end
+		hrp.Velocity = velocity
+		humanoid.PlatformStand = true
+	end)
+	button.MouseButton1Click:Connect(function()
+		flyActive = not flyActive
+		humanoid.PlatformStand = flyActive
+		if flyActive then
+			button.Text = "Fly: ON"
+		else
+			button.Text = "Fly: OFF"
+			hrp.Velocity = Vector3.new(0,0,0)
+			humanoid.PlatformStand = false
+		end
+	end)
+end
+coroutine.wrap(RUSJJP_fake_script)()
+
